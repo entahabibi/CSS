@@ -1,0 +1,33 @@
+@media screen and (max-width:600px){
+    
+
+.abb{
+
+    background-color: green;
+    color: white;
+    font-size: 60pt;
+    font-weight: bolder;
+    font-family: 'Times New Roman', Times, serif;
+    border-left: 20px green;
+    text-align: center;
+
+   
+}
+}
+  .ab:first-letter {
+background-color: azure;
+color: red;
+font-size: 37pt;
+
+  }
+  .abb{
+
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    border-radius: 20px;
+    margin: 5px;
+    gap: 20px;
+    padding: 9px;
+   
+  }
